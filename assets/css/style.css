@@ -11,18 +11,22 @@
     --border: #2a2220;
 }
 
+*{
+    margin: 0;
+    padding: 0;
+}
+
 body {
     font-family: 'Cormorant Garamond', serif;
     font-size: 1.15rem; line-height: 1.8;
     color: var(--texte);
-    background: var(--noir);
+    background: var(--border);
 }
 
 h1 {
     font-family: 'IM Fell English', serif;
     font-size: 3.5rem; text-transform: uppercase;
-    letter-spacing: 0.3em; color: var(--rouge);
-    text-shadow: 0 0 12px rgba(139,0,0,.6);
+    color: var(--red);
 }
 h2 {
     font-family: 'IM Fell English', serif; 
@@ -30,4 +34,90 @@ h2 {
 }
 h3 { font-family: 'Special Elite', monospace;
     font-size: 1.4rem; color: var(--vert);
+}
+
+header{
+    color: red;
+    background-color: var(--black);
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 2% 5%;
+    ul{
+        color: white;
+        display: flex;
+        flex-direction: row;
+        list-style: none;
+        justify-content: space-around;
+        li{
+            padding: 0 10px;
+        }
+    }
+}
+.hero-secton{
+    padding: 0 5%;
+    background-color: var(--black);
+    color: white;
+    padding-bottom: 2%;
+    .hero-txt-coupe{
+        width: 45%;
+    }
+}
+
+section.section-lore_concept{
+    margin: 5% 10%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    color: white;
+    h2{
+        color: var(--bloodyred)
+    }
+    p{
+        color: var(--lightertext);
+    }
+    p.div-section-lore_concept-warning{
+        color: var(--bloodyred);
+        border-style: solid;
+        border-width: 2px;
+        padding: 2%;
+        margin: 5% 0 0 0;
+    }
+}
+
+section.section-players{
+    padding: 2% 0;
+    color: white;
+    background-color: var(--black);
+    .p-players{
+        margin: 0 3%;
+        color: var(--bloodyred);
+    }
+    h2{
+        margin: 0 3%;
+        color: var(--bloodyred);
+    }
+    .container-cards-players{
+        gap: 5%;
+        margin: 0 2.5%;
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        .cards-players{
+            .preview-img{
+                border-style: solid;
+                border-width: 2px;
+                border-color: var(--border);
+                height: 5vw;
+            }
+            h3{
+                color: var(--green);
+            }
+            .div-cards-players-txt{
+                border-width: 2px;
+                padding: 4%;
+                border-style: solid;
+                border-top-style: none;
+                border-color: var(--border);
+            }
+        }
+    }
 }
