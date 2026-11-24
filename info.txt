@@ -1,0 +1,17 @@
+:root {
+  --noir: #0b0909;
+  --charbon: #161212;
+  --texte: #b8b0a8;
+  --texte-doux: #7a726b;
+  --rouge: #8b0000;
+  --rouge-vif: #c0392b;
+  --vert: #4a5d3a;
+  --bordure: #2a2220;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=IM+Fell+English&family=Special+Elite&family=Cormorant+Garamond:wght@400;600&display=swap');
+
+body { font-family: 'Cormorant Garamond', serif; font-size: 1.15rem; line-height: 1.8; color: var(--texte); background: var(--noir); }
+h1 { font-family: 'IM Fell English', serif; font-size: 3.5rem; text-transform: uppercase; letter-spacing: 0.3em; color: var(--rouge); text-shadow: 0 0 12px rgba(139,0,0,.6); }
+h2 { font-family: 'IM Fell English', serif; font-size: 2rem; letter-spacing: 0.15em; }
+h3 { font-family: 'Special Elite', monospace; font-size: 1.4rem; color: var(--vert); }
