@@ -1,0 +1,171 @@
+================================================================================
+CHRONOS ESCAPE - HISTOIRE ET CONTENUS DU SITE (STYLE ARG MINECRAFT)
+================================================================================
+
+
+
+--------------------------------------------------------------------------------
+1. L'HISTOIRE DE FOND (LORE ARG)
+--------------------------------------------------------------------------------
+
+
+
+LE MYTHE DE LA « SEED 00:00 »
+
+À l'origine, Chronos Escape n'était pas un centre de loisirs. C'était une installation souterraine construite autour d'une anomalie : un ancien complexe de serveurs et de salles d'expérimentation bloqué à 03h14 du matin, là où le temps cesse de s'écouler normalement.
+Les premiers explorateurs — surnommés les Joueurs Témoins — racontent que le bâtiment se comporte comme une carte corrompue : des couloirs apparaissent là où il n'y avait qu'un mur de briques, des panneaux affichent des coordonnées impossibles, et certaines salles semblent avoir été construites par quelqu'un qui tentait de reprogrammer la réalité avant de disparaître.
+Aujourd'hui, l'établissement ouvre officiellement ses portes au public sous forme d'Escape Game... du moins, c'est la version officielle. Selon les rumeurs, chaque scénario est en réalité une sauvegarde instable extraite d'une boucle temporelle. Ceux qui entrent doivent résoudre les énigmes avant que la « corruption » ne réinitialise la pièce — ou pire, ne garde une trace d'eux dans le système.
+
+
+
+AMBIANCE ET CODES VISUELS
+- Ton : Mystérieux, un brin inquiétant, rétro-numérique, avec une touche d'étrange familier (comme un monde solo dans lequel on réalise soudain qu'on n'est pas seul).
+- Indices ARG disséminés : mentions d'heures figées (03:14), noms d'anciens techniciens/joueurs disparus (K_09, M. Vasseur, Seed_Null), coordonnées qui ne mènent nulle part, notes en bas de page qui semblent contredire le texte principal.
+
+
+--------------------------------------------------------------------------------
+2. PAGE D'ACCUEIL (index.html)
+--------------------------------------------------------------------------------
+
+[HERO / ACCROCHE PRINCIPALE]
+Titre : CHRONOS ESCAPE — « Ne faites pas confiance à l'horloge. »
+Sous-titre : Un centre d'Escape Game bâti sur une faille temporelle. Entrez, résolvez l'anomalie, et sortez avant la prochaine réinitialisation.
+
+
+
+[LE CONCEPT DU LIEU]
+
+Bienvenue à Chronos Escape, un complexe immersif où chaque salle fonctionne comme un fragment de réalité figé dans le temps. Ici, pas de cadenas achetés dans le commerce ni de décors en carton : nos salles reproduisent des zones d'archives, des chambres de test et des espaces abandonnés où le temps s'est bloqué, dédoublé ou corrompu.
+Votre mission : observer, fouiller, déchiffrer et coopérer pour rétablir la séquence avant la fin du compte à rebours. Mais attention : certains visiteurs affirment que le bâtiment se souvient des équipes précédentes... et que certains messages n'ont pas été écrits par notre équipe d'animation.
+Note système [Archive_04] : Si un panneau affiche un texte qui ne correspond pas à l'énigme en cours, ne le signalez pas à l'accueil. Notez-le.
+[APERÇU DES SALLES PHARES]
+
+- Salle 01 — Le Chunk Oublié (Ambiance : ruines souterraines & couloirs en boucle)
+  Un sous-sol qui ne figure sur aucun plan d'architecte. Chaque fois que vous ouvrez une porte, la pièce semble légèrement différente.
+
+
+
+- Salle 02 — Fréquence 03:14 (Ambiance : laboratoire rétro & transmissions paranormales)
+  Une salle de contrôle figée à 03h14 du matin. Les écrans diffusent des enregistrements d'une équipe portée disparue lors d'un test nocturne.
+
+
+
+- Salle 03 — Le Dernier Joueur (Ambiance : monde corrompu & énigmes psychologiques)
+  Une simulation qui imite une maison abandonnée. Tout paraît calme jusqu'à ce que vous remarquiez que les objets changent de place quand personne ne regarde.
+
+
+
+[AVIS DES JOUEURS]
+
+- @Léo_Build (4,9/5) : « On avait l'impression d'être dans une vidéo ARG en vrai. À un moment, un bruit de pas s'est arrêté pile quand on s'est retournés. Incroyable. »
+- @Camille_R (5/5) : « Les énigmes sont super bien pensées et l'ambiance est vraiment prenante. Par contre, quelqu'un a laissé un mot griffonné derrière le dernier tableau... ça nous a glacé le sang. »
+- @Nolan99 (4,8/5) : « Meilleur escape game qu'on ait fait. Le thème de la boucle temporelle est génial et la fin nous a laissés sans voix. »
+- @Entite_Inconnue (5/5) : « Vous avez bien trouvé la sortie. Mais avez-vous vérifié ce qui est resté derrière vous ? »
+
+[INFOS PRATIQUES]
+
+- Adresse : 14 Impasse des Horlogers (Zone Nord — Coordonnées relevées : 49.8941° N, 2.2958° E — bâtiment sans enseigne lumineuse)
+- Horaires d'ouverture :
+
+  * Mercredi – Vendredi : 14h00 – 22h30
+  * Samedi – Dimanche : 10h00 – 23h30
+  * Lundi – Mardi : Fermé pour maintenance de la timeline
+
+- Téléphone / Contact : contact@chronosescape-arg.fr — Ligne directe : 03 XX XX XX XX (répondeur automatique actif après 21h)
+
+--------------------------------------------------------------------------------
+3. PAGE DES MISSIONS (missions.html)
+--------------------------------------------------------------------------------
+
+[INTRODUCTION DU CATALOGUE]
+Sélectionnez une sauvegarde (scénario). Chaque session est encadrée par un Game Master (ou Observateur), mais la stabilité de la salle dépend uniquement de votre équipe.
+
+[SCÉNARIO 1 : LE CHUNK OUBLIÉ]
+- Pitch : Vous pénétrez dans une extension souterraine découverte lors de travaux d'agrandissement. Les murs portent des marques de pioche et d'anciens repères laissés par un bâtisseur obsédé par une « sortie secrète ». Plus vous avancez, plus la géométrie des pièces défie la logique.
+- Durée : 60 minutes
+- Niveau de difficulté : Intermédiaire (3 / 5)
+- Taux de réussite : 58 %
+- Nombre de joueurs : 2 à 5 joueurs
+- Tarifs :
+
+  * 2 joueurs : 36 € / personne
+  * 3 joueurs : 32 € / personne
+  * 4 à 5 joueurs : 28 € / personne
+
+- Règles du jeu :
+
+  1. Ne forcez jamais un mécanisme ou une trappe : si cela résiste, ce n'est pas la bonne séquence.
+  2. Gardez votre talkie-walkie allumé en permanence.
+  3. Si vous entendez frapper trois coups de l'autre côté d'un mur, ne répondez pas.
+  4. Interdiction de prendre des photos avec flash dans la zone des archives.
+
+[SCÉNARIO 2 : FRÉQUENCE 03:14]
+
+- Pitch : En 1998, une équipe de nuit a enregistré une transmission étrange depuis la salle de contrôle B. Depuis ce soir-là, l'horloge murale refuse d'avancer au-delà de 03:14. Vous devez reconstituer le journal de bord des techniciens et couper le signal avant que la salle ne bascule en mode « verrouillage ».
+- Durée : 75 minutes
+- Niveau de difficulté : Difficile (4 / 5)
+- Taux de réussite : 39 %
+- Nombre de joueurs : 3 à 6 joueurs
+- Tarifs :
+
+  * 3 joueurs : 35 € / personne
+  * 4 joueurs : 31 € / personne
+  * 5 à 6 joueurs : 27 € / personne
+
+- Règles du jeu :
+
+  1. L'observation et la prise de notes sont essentielles : certains indices n'apparaissent que brièvement.
+  2. Ne touchez pas aux câbles rouges marqués DO NOT CUT (sauf instruction explicite d'une énigme).
+  3. Les personnes sensibles aux lumières clignotantes ou aux sons soudains sont invitées à le signaler avant l'entrée.
+  4. Toute sortie anticipée est possible à tout moment via la porte de secours éclairée.
+
+[SCÉNARIO 3 : LE DERNIER JOUEUR]
+
+- Pitch : Vous entrez dans ce qui ressemble à une maison de campagne laissée intacte depuis des années. Une radio grésille dans l'entrée, une partie d'échecs est restée en cours sur la table, et un carnet ouvert indique : « Je croyais être seul sur cette carte. » À mesure que vous résolvez les énigmes, vous découvrez que quelqu'un a modifié les règles du jeu de l'intérieur.
+- Durée : 60 minutes
+- Niveau de difficulté : Expert (5 / 5)
+- Taux de réussite : 24 %
+- Nombre de joueurs : 2 à 4 joueurs
+
+- Tarifs :
+
+  * 2 joueurs : 39 € / personne
+  * 3 joueurs : 34 € / personne
+  * 4 joueurs : 30 € / personne
+
+- Règles du jeu :
+
+  1. Ce scénario comporte des moments de tension psychologique et de pénombre : cohésion d'équipe obligatoire.
+  2. Ne laissez aucun objet important derrière vous lorsque vous changez de pièce.
+  3. Lisez chaque message jusqu'au bout — même les lignes qui semblent être des bugs d'affichage.
+  4. À la fin du temps imparti, la salle se réinitialise automatiquement : récupérez toutes vos affaires personnelles.
+
+
+
+[SCÉNARIO 4 : LA SALLE D'ATTENTE (BONUS / INITIATION)]
+
+- Pitch : Avant d'accéder aux zones les plus instables, les nouvelles recrues passent par la salle d'attente. Tout semble banal : des chaises, une horloge, un vieux téléviseur et un dossier posé sur une table. Pourtant, rien ici n'est placé par hasard, et la sortie n'apparaît que lorsque vous comprenez ce qui cloche.
+- Durée : 45 minutes
+- Niveau de difficulté : Débutant (2 / 5)
+- Taux de réussite : 76 %
+- Nombre de joueurs : 2 à 6 joueurs
+
+- Tarifs :
+  * 2 joueurs : 30 € / personne
+  * 3 à 4 joueurs : 26 € / personne
+  * 5 à 6 joueurs : 23 € / personne
+
+- Règles du jeu :
+  1. Idéal pour découvrir l'univers Chronos Escape et les mécaniques d'observation.
+  2. La force physique n'est jamais nécessaire : utilisez votre logique et votre sens du détail.
+  3. Vous pouvez demander jusqu'à 3 indices à l'opérateur sans pénalité.
+  4. Respectez le matériel et l'ambiance des lieux.
+
+--------------------------------------------------------------------------------
+4. PIED DE PAGE (COMMUN AUX DEUX PAGES)
+--------------------------------------------------------------------------------
+
+CHRONOS ESCAPE — Système de confinement temporel & centre d'Escape Game
+Version du build : v0.3.14-ARG | Dernière synchronisation : 03:14:09
+Navigation : Accueil (index.html) • Missions (missions.html) • Infos pratiques
+Mentions légales fictives / pédagogiques — Projet réalisé dans le cadre d'un exercice de création de site vitrine.
