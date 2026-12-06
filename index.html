@@ -8,62 +8,84 @@
 </head>
 <body>
     <header>
-        <p class="header-txt">5840/ZARIA</p>
+        <img src="./assets/imgs/chonos-escape-logo.svg" alt="Logo Escape Game">
         <nav>
             <ul>
-                <li>Acceuil</li>
+                <li>Accueil</li>
+                <li>Contact</li>
                 <li>Missions</li>
-                <li>Infos pratiques</li>
             </ul>
         </nav>
     </header>
-
-    <section class="hero-secton">
-        <h1>Fréquence<span>5840</span></h1>
-        <p>« Ne les cherchez pas. Écoutez. »</p>
-        <p class="hero-txt-coupe">Un escape game bâti dans une ancienne station radio militaire. Écoutez le signal, déchiffrez les messages, sortez avant la fin de l’émission.</p>
-    </section>
     <main>
-        <section class="section-lore_concept">
-            <div class="div-section-lore_concept-lore">
-                <h2>Lore</h2>
-                <p>Trois potes — Mark, Hugo et Kylian — font des urbex de nuit. Leur dernière expédition : la station radio militaire russe abandonnée R-117 « ZARIA », qui émettrait encore sur 5840 kHz. Le 14 novembre, ils postent leur dernier message. Personne ne les a revus ressortir.</p>
-            </div>
-            <div class="div-section-lore_concept-concept">
-                <h2>Concept</h2>
-                <p>Un complexe immersif reconstitué à partir du dossier R-117 : pas de décors en carton, une vraie salle de contrôle, des couloirs de transmission, des espaces abandonnés. Votre mission : couper le signal avant la fin du compte à rebours.</p>
-                <p class="div-section-lore_concept-warning">Note [Archive_04] : si un casque diffuse un message qui ne correspond pas à l’énigme, ne le signalez pas. Notez-le.</p>
-            </div>
+        <section class="hero">
+            <h1>Bienvenue sur Chronos Escape, le centre des Escape Games !</h1>
+            <p>Gardez des souvenirs inoubliables au travers nos differents scénariots grâce a Chronos Escape</p>
+            <p>Chronos Escape est un site web qui permet aux passionnés d'escape game de voir l'expérience des autres joueurs, de découvrir de nouvelles salles. Que vous soyez un joueur débutant ou expérimenté, Chronos Escape est l'endroit idéal pour trouver des missions captivantes.</p>
         </section>
-        <section class="section-players">
-            <p class="p-players">00 / Les personnages</p>
-            <h2 class="who-is-bro?">Qui sont-ils ?</h2>
-            <div class="container-cards-players">
-                <div class="cards-players">
-                    <div class="preview-img"></div>
-                    <div class="div-cards-players-txt">
-                        <h3>Mark</h3>
-                        <p>Le leader</p>
-                        <p>Il organise tout, ne montre jamais sa peur.</p>
-                    </div>
+        <section class="stats">
+            <h2>Chronos Escape, le repaire des passionnés d'escape game</h2>
+            <p>Ne choisissez plus votre prochaine salle au hasard. Sur Chronos Escape, accédez aux retours d'expérience de la communauté et repérez en quelques clics la mission parfaite pour votre prochaine sortie.</p>
+            <div class="stats-container">
+                <div>
+                    <h3>Sessions</h3>
+                    <p>306 365</p>
                 </div>
-                <div class="cards-players">
-                    <div class="preview-img"></div>
-                    <div class="div-cards-players-txt">
-                        <h3>Hugo</h3>
-                        <p>Le bidouilleur</p>
-                        <p>Il s’y connaît en radio et en électronique.</p>
-                    </div>
+                <div>
+                    <h3>Notes et Avis</h3>
+                    <p>106 978</p>
                 </div>
-                <div class="cards-players">
-                    <div class="preview-img"></div>
-                    <div class="div-cards-players-txt">
-                        <h3>Kylian</h3>
-                        <p>Le cameraman</p>
-                        <p>Il filme tout avec sa GoPro.</p>
-                    </div>
+                <div>
+                    <h3>Joueurs</h3>
+                    <p>30 009</p>
+                </div>
+                <div>
+                    <h3>Salles</h3>
+                    <p>1 106</p>
                 </div>
             </div>
+            <div class="stats-container-infos">
+                <div>
+                    <h3>Réservez un crénaux facilement avec notre formulaire en ligne !</h3>
+                    <p>Choisissez le jour et l'heure qui vous conviennent en quelques clics. Recevez une confirmation immédiate par e-mail, sans attente ni appel téléphonique.</p>
+                </div>
+                <div>
+                    <h3>Réservez un crénaux facilement avec notre formulaire en ligne !</h3>
+                    <p>Sélectionnez vos disponibilités en un instant et validez votre rendez-vous en toute simplicité, 24h/24 et 7j/7.</p>
+                </div>
+                <div>
+                    <h3>Partagez avec vos amis et la communauté sur les résaux</h3>
+                    <p>Faites découvrir l'expérience à votre entourage en un clic. Publiez votre participation, échangez vos bons plans et invitez vos proches à vous rejoindre.</p>
+                </div>
+            </div>
+            <form action="" method="post" id="form">
+                <fieldset>
+                    <div class="form-group">
+                        <label for="firstname">Nom</label>
+                        <input type="text" class="form-control" id="firstname" placeholder="Nom" required
+                            pattern="[A-Za-z]{3,}" minlength="2" title="Le nom ne peut contenir que des lettres">
+                            <p class="msg-name"></p>                
+                    </div>
+                    <div class="form-group">
+                        <label for="lastname">Prénom</label>
+                        <input type="text" class="form-control" id="lastname" placeholder="Prénom" required
+                            minlength="3" pattern="[A-Za-z]{2,}" title="Le nom ne peut contenir que des lettres">
+                            <p class="msg-lastname"></p>                
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Adresse mail</label>
+                        <input type="email" class="form-control" id="email" placeholder="monmail@exemple.com" required
+                            pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$">
+                            <p class="msg-mail"></p>                
+                    </div>
+                    <div class="form-group">
+                        <label for="checkbox-terms">J'accepte que ces informations soient enregistrées et utilisées</label>
+                        <input type="checkbox" class="form-control" id="checkbox-terms" required>
+                        <p class="msg-checkbox"></p>
+                    </div>
+                </fieldset>
+                <button type="submit" class="btn btn-primary">S'inscrire</button>
+            </form>
         </section>
     </main>
 </body>

@@ -1,122 +1,153 @@
-@import url('https://fonts.googleapis.com/css2?family=IM+Fell+English&family=Special+Elite&family=Cormorant+Garamond:wght@400;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
 
 :root {
-    --black: #0b0909;
-    --charbon: #161212;
-    --text: #b8b0a8;
-    --lightertext: #7a726b;
-    --red: #8b0000;
-    --bloodyred: #c0392b;
-    --green: #4a5d3a;
-    --border: #2a2220;
+    --color-primary: #1f3a5f;   
+    --color-primary-dark: #162b47;
+    --color-primary-light: #3b5b8a;
+
+    --color-accent: #ff6b57;
+    --color-accent-variant1: #e24f3b;
+    --color-accent-variant2: #ff8d7d;
+
+    --color-bg: #f6f8fb;
+    --color-bg-variant: #ffffff;
+
+    --color-text-primary: #ffffff;
+    --color-text: #9aa5b5;
+    --color-text2: #3d4a5f;
 }
 
 *{
-    margin: 0;
     padding: 0;
+    margin: 0;
 }
 
-body {
-    font-family: 'Cormorant Garamond', serif;
-    font-size: 1.15rem; line-height: 1.8;
-    color: var(--texte);
-    background: var(--border);
-}
-
-h1 {
-    font-family: 'IM Fell English', serif;
-    font-size: 3.5rem; text-transform: uppercase;
-    color: var(--red);
-}
-h2 {
-    font-family: 'IM Fell English', serif; 
-    font-size: 2rem; letter-spacing: 0.15em;
-}
-h3 { font-family: 'Special Elite', monospace;
-    font-size: 1.4rem; color: var(--vert);
+body{
+    font-family: "Roboto", sans-serif;
 }
 
 header{
-    color: red;
-    background-color: var(--black);
+    padding: 1%;
     display: flex;
-    flex-direction: row;
     justify-content: space-between;
-    padding: 2% 5%;
-    ul{
-        color: white;
+    align-items: center;
+    background-color: var(--color-primary);
+    border-bottom-style: solid;
+    nav ul{
+        color: var(--color-accent);
+        font-weight: bold;
+        font-size: 1.1rem;
         display: flex;
-        flex-direction: row;
-        list-style: none;
-        justify-content: space-around;
+        gap: 3rem;
+        
         li{
-            padding: 0 10px;
+            transition: 1s ease;
+            list-style-type: none;
+            color: var(--color-accent-variant1);
+            padding: 1em 2em;
+            &:hover{
+                color: var(--color-accent-variant2);
+            }
+        }
+        li:last-child{
+            background-color: var(--color-bg);
+            border-radius: 20px;
+            &:hover{
+                color: var(--color-accent-variant2);
+                background-color: var(--color-primary-light);
+                box-shadow: 2px 5px 5px var(--color-primary-dark);
+            }
         }
     }
-}
-.hero-secton{
-    padding: 0 5%;
-    background-color: var(--black);
-    color: white;
-    padding-bottom: 2%;
-    .hero-txt-coupe{
-        width: 45%;
+    img{
+        width: 15%;
+    }
+}*
+
+section.hero{
+    text-align: center;
+    background-image: url("https://img.magnific.com/photos-gratuite/adolescents-etonnes-examinent-boite-ouverte_1153-303.jpg?semt=ais_hybrid&w=740&q=80");
+    color: var(--color-bg);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    height: 85vh;
+    p{
+        margin: 2% 0;
+        font-width: bold;
+        font-size: 1.8rem;
+        margin-left: 18%;
+        margin-right: 18%;
+    }
+    h1{
+        padding: 5% 0;
+        font-width: bold;
+        font-size: 4rem;
+        margin-left: 18%;
+        margin-right: 18%;
     }
 }
-
-section.section-lore_concept{
-    margin: 5% 10%;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    color: white;
+section.stats{
+    width: 100%;
+    text-align: center;
+    background-color: var(--color-primary-light);
+    color: var(--color-text-primary);
     h2{
-        color: var(--bloodyred)
+        padding: 3% 0;
+        font-width: bold;
+        font-size: 2rem;
+        margin-left: 18%;
+        margin-right: 18%;
     }
     p{
-        color: var(--lightertext);
+        margin: 2% 0;
+        font-width: bold;
+        font-size: 1.3rem;
+        margin-left: 20%;
+        margin-right: 20%;
     }
-    p.div-section-lore_concept-warning{
-        color: var(--bloodyred);
-        border-style: solid;
-        border-width: 2px;
-        padding: 2%;
-        margin: 5% 0 0 0;
+    .stats-container{
+        margin: 5% 10%;
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+        div{
+            border: solid;
+            border-width: 2px;
+        }
     }
-}
-
-section.section-players{
-    padding: 2% 0;
-    color: white;
-    background-color: var(--black);
-    .p-players{
-        margin: 0 3%;
-        color: var(--bloodyred);
-    }
-    h2{
-        margin: 0 3%;
-        color: var(--bloodyred);
-    }
-    .container-cards-players{
+    .stats-container-infos{
+        margin: 0 10%;
         gap: 5%;
-        margin: 0 2.5%;
         display: grid;
         grid-template-columns: 1fr 1fr 1fr;
-        .cards-players{
-            .preview-img{
-                border-style: solid;
-                border-width: 2px;
-                border-color: var(--border);
-                height: 5vw;
-            }
-            h3{
-                color: var(--green);
-            }
-            .div-cards-players-txt{
-                border-width: 2px;
-                padding: 4%;
-                border-style: solid;
-                border-top-style: none;
-                border-color: var(--border);
+        h3{
+            margin: 5% 0;
+            text-decoration: underline;
+            font-size: 1.2rem;
+        }
+        p{
+            font-size: 1rem;
+        }
+    }
+    form{
+        padding: 2%;
+        background-color: #162b47;
+        fieldset{
+            border-style: none;
+            div.form-group{
+                label{
+                    text-align: left;
+                    margin-bottom: 2%;
+                }
+                input[type="checkbox"]{
+                    margin: 0;
+                }
+                input[type="checkbox"]:checked{
+                    background-color: red;
+                }
+                margin-left: 35%;
+                margin-right: 35%;
+                display: flex;
+                flex-direction: column;
             }
         }
     }
