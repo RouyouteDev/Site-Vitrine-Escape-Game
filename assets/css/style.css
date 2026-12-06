@@ -69,7 +69,7 @@ header{
 
 section.hero{
     text-align: center;
-    background-image: url("https://img.magnific.com/photos-gratuite/adolescents-etonnes-examinent-boite-ouverte_1153-303.jpg?semt=ais_hybrid&w=740&q=80");
+    background-image: linear-gradient(rgba(10, 15, 30, 0.65), rgba(10, 15, 30, 0.72)), url("https://img.magnific.com/photos-gratuite/adolescents-etonnes-examinent-boite-ouverte_1153-303.jpg?semt=ais_hybrid&w=740&q=80");
     color: var(--color-bg);
     background-repeat: no-repeat;
     background-position: center;
@@ -121,6 +121,7 @@ section.stats{
             padding: 1rem;
         }
         div:hover{
+            transition: 1s ease;
             scale: 1.05;
             background-color: var(--color-primary);
             box-shadow: 8px 8px 8px #162b47;
@@ -162,6 +163,7 @@ section.stats{
                     border-color: transparent;
                 }
                 input:focus{
+                    transition: 1s ease;
                     outline: none;
                     border-color: var(--color-accent-variant2);
                     border-style: solid;
@@ -211,13 +213,15 @@ section.rooms{
                 border-bottom-left-radius: 0;
                 border-bottom-right-radius: 0;
                 width: 100%;
-                height: 45%;
+                height: 200px;
+                object-fit: cover;
             }
             div.container-stars{
                 display: flex;
                 margin-left: 10%;
                 img{
                     width: 5%;
+                    height: auto;
                 }
                 p{
                     margin-left: 29.5%;
@@ -226,10 +230,10 @@ section.rooms{
             div.description{
                 margin-top: 2%;
                 margin-left: 5%;
+                margin-bottom: 1rem;
                 gap: 1rem;
                 display: grid;
                 grid-template-columns: 1fr 1fr;
-                grid-template-rows: 1fr 1fr;
             }
             div.infos-salle{
                 display: flex;
@@ -253,14 +257,50 @@ section.rooms{
     }
 }
 
-/* @media screen and (max-width: 700px) {
-    div.salles-container {
-        display: grid;
-        grid-template-columns: 1fr!important;
+footer{
+    padding: 2%;
+    align-items: center;
+    display: flex;
+    color: var(--color-text-primary);
+    background-color: var(--color-primary);
+    gap: 5%;
+    img{
+        width: 35%;
+    }
+    ul{
+        li{
+            list-style: none;
+        }
+        li:first-child{
+            margin-bottom: 20%;
+            font-size: 1.15rem;
+        }
     }
 }
-@media screen and (min-width: 700px){
-    div.salle{
-        height: 60%;
+a{
+    color: inherit;
+    text-decoration: none;
+}
+a:hover{
+    text-decoration: underline;
+}
+
+@media screen and (max-width: 700px) {
+    div.salles-container {
+        display: grid;
+        grid-template-columns: 1fr !important;
+        height: 150vh;
     }
-} */
+    footer{
+        img{
+            display: none;
+        }
+        flex-direction: row;
+        ul{
+            margin: 20%;
+            li{
+                margin-bottom: 2%;
+            }
+        }
+    }
+}
