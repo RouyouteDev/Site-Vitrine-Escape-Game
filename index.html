@@ -61,31 +61,106 @@
             <form action="" method="post" id="form">
                 <fieldset>
                     <div class="form-group">
-                        <label for="firstname">Nom</label>
+                        <label for="firstname">Nom:</label>
                         <input type="text" class="form-control" id="firstname" placeholder="Nom" required
                             pattern="[A-Za-z]{3,}" minlength="2" title="Le nom ne peut contenir que des lettres">
                             <p class="msg-name"></p>                
                     </div>
                     <div class="form-group">
-                        <label for="lastname">Prénom</label>
+                        <label for="lastname">Prénom:</label>
                         <input type="text" class="form-control" id="lastname" placeholder="Prénom" required
                             minlength="3" pattern="[A-Za-z]{2,}" title="Le nom ne peut contenir que des lettres">
                             <p class="msg-lastname"></p>                
                     </div>
                     <div class="form-group">
-                        <label for="email">Adresse mail</label>
+                        <label for="email">Adresse mail:</label>
                         <input type="email" class="form-control" id="email" placeholder="monmail@exemple.com" required
                             pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$">
                             <p class="msg-mail"></p>                
                     </div>
                     <div class="form-group">
-                        <label for="checkbox-terms">J'accepte que ces informations soient enregistrées et utilisées</label>
-                        <input type="checkbox" class="form-control" id="checkbox-terms" required>
+                        <label for="checkbox-terms" id="label-terms"><input type="checkbox" class="form-control" id="checkbox-terms" required> J'accepte que ces informations soient enregistrées et utilisées</label>
                         <p class="msg-checkbox"></p>
                     </div>
+                    <button type="submit" class="btn-form">S'inscrire</button>
                 </fieldset>
-                <button type="submit" class="btn btn-primary">S'inscrire</button>
             </form>
+        </section>
+        <section class="rooms">
+            <h2>Nos dernieres salles ouvertes</h2>
+            <div class="salles-container">
+                <div class="salle">
+                    <img src="https://img.magnific.com/vecteurs-premium/pixel-censure-signe-noir-censeur-bar-concept-icone-isole-fond-blanc_705714-561.jpg?semt=ais_hybrid&w=740&q=80" alt="Salle des sacrifices">
+                    <div class="infos-salle">
+                        <p>Nouveau !</p>
+                        <p>+ 18</p>
+                        <p>Tendance !!</p>
+                    </div>
+                    <h3>Salle des sacrifices</h3>
+                    <p>De: Chronos Escape</p>
+                    <div class="container-stars">
+                        <img src="./assets/imgs/stars.svg" alt="Étoile">
+                        <img src="./assets/imgs/stars.svg" alt="Étoile">
+                        <img src="./assets/imgs/stars.svg" alt="Étoile">
+                        <img src="./assets/imgs/stars.svg" alt="Étoile">
+                        <img src="./assets/imgs/stars.svg" alt="Étoile">
+                        <p>Aucuns avis</p>
+                    </div>
+                    <div class="description">
+                        <p>1-10 Joueurs</p>
+                        <p>Professionnel</p>
+                        <p>60 minutes</p>
+                        <p>41 €</p>
+                    </div>
+                </div>
+                <div class="salle">
+                    <img src="https://i.etsystatic.com/23313855/r/il/f7e29f/7416435129/il_fullxfull.7416435129_tubh.jpg" alt="Salle des secrets">
+                    <div class="infos-salle">
+                        <p>Nouveau !</p>
+                        <p>Tendance !!</p>
+                    </div>
+                    <h3>Chambre des secrets</h3>
+                    <p>De: Chronos Escape</p>
+                    <div class="container-stars">
+                            <img src="./assets/imgs/stars.svg" alt="Étoile">
+                            <img src="./assets/imgs/stars.svg" alt="Étoile">
+                            <img src="./assets/imgs/stars.svg" alt="Étoile">
+                            <img src="./assets/imgs/stars.svg" alt="Étoile">
+                            <img src="./assets/imgs/stars.svg" alt="Étoile">
+                        <p>Aucuns avis</p>
+                    </div>
+                    <div class="description">
+                        <p>1-5 Joueurs</p>
+                        <p>Amateurs</p>
+                        <p>100 minutes</p>
+                        <p>63 €</p>
+                    </div>
+                </div>
+                <div class="salle">
+                    <img src="https://media.istockphoto.com/id/2184188018/fr/photo/salle-dinterrogatoire-vide-rendu-3d.jpg?s=612x612&w=0&k=20&c=QWFSOYdMQdT2JplCVw_47dzypQgS2lV3YC7_wDfKdu4=" alt="Salle d'interrogatoire">
+                    <div class="infos-salle">
+                        <p>Nouveau !</p>
+                        <p>WTF !</p>
+                        <p>En reduction !</p>
+                    </div>
+                        <h3>Salle d'interrogatoire</h3>
+                        <p>De: Chronos Escape</p>
+                        <div class="container-stars">
+                            <img src="./assets/imgs/stars.svg" alt="Étoile">
+                            <img src="./assets/imgs/stars.svg" alt="Étoile">
+                            <img src="./assets/imgs/stars.svg" alt="Étoile">
+                            <img src="./assets/imgs/stars.svg" alt="Étoile">
+                            <img src="./assets/imgs/stars.svg" alt="Étoile">
+                            <p>Aucuns avis</p>
+                        </div>
+                        <div class="description">
+                            <p>1-3 Joueurs</p>
+                        <p>Intermédiaire</p>
+                        <p>35 minutes</p>
+                        <p>23 €</p>
+                    </div>
+                </div>
+            </div>
         </section>
     </main>
 </body>
