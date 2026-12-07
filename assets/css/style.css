@@ -1,0 +1,338 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+    --color-primary: #1f3a5f;   
+    --color-primary-dark: #162b47;
+    --color-primary-light: #3b5b8a;
+
+    --color-accent: #ff6b57;
+    --color-accent-variant1: #e24f3b;
+    --color-accent-variant2: #ff8d7d;
+
+    --color-bg: #f6f8fb;
+    --color-bg-variant: #ffffff;
+
+    --color-text-primary: #ffffff;
+    --color-text: #9aa5b5;
+    --color-text2: #3d4a5f;
+}
+
+*{
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    font-family: "Roboto", sans-serif;
+}
+
+header{
+    padding: 1%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--color-primary);
+    border-bottom-style: solid;
+    nav ul{
+        color: var(--color-accent);
+        font-weight: bold;
+        font-size: 1.1rem;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1rem 3rem;
+        
+        li{
+            transition: 1s ease;
+            list-style-type: none;
+            color: var(--color-accent-variant1);
+            padding: 0.8em 1.5em;
+            &:hover{
+                color: var(--color-accent-variant2);
+            }
+        }
+        li:last-child{
+            background-color: var(--color-bg);
+            border-radius: 20px;
+            &:hover{
+                color: var(--color-accent-variant2);
+                background-color: var(--color-primary-light);
+                box-shadow: 2px 5px 5px var(--color-primary-dark);
+            }
+        }
+    }
+    img{
+        width: 15%;
+        min-width: 100px;
+    }
+}
+
+section.hero{
+    text-align: center;
+    background-image: linear-gradient(rgba(10, 15, 30, 0.65), rgba(10, 15, 30, 0.72)), url("https://img.magnific.com/photos-gratuite/adolescents-etonnes-examinent-boite-ouverte_1153-303.jpg?semt=ais_hybrid&w=740&q=80");
+    color: var(--color-bg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    min-height: 75vh;
+    padding: 4% 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    p{
+        margin: 2% 8%;
+        font-weight: bold;
+        font-size: 1.4rem;
+    }
+    h1{
+        padding: 3% 0;
+        font-weight: bold;
+        font-size: 2.8rem;
+        margin: 0 8%;
+    }
+}
+
+section.stats{
+    width: 100%;
+    text-align: center;
+    background-color: var(--color-primary-light);
+    color: var(--color-text-primary);
+    h2{
+        padding: 3% 0;
+        font-weight: bold;
+        font-size: 1.8rem;
+        margin: 0 8%;
+    }
+    p{
+        margin: 2% 8%;
+        font-weight: bold;
+        font-size: 1.2rem;
+    }
+    .stats-container{
+        margin: 4% 5%;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 1rem;
+        div{
+            flex: 1 1 180px;
+            border: solid;
+            border-width: 2px;
+            padding: 1rem;
+        }
+        div:hover{
+            transition: 1s ease;
+            scale: 1.05;
+            background-color: var(--color-primary);
+            box-shadow: 8px 8px 8px #162b47;
+        }
+    }
+    .stats-container-infos{
+        margin: 2% 5%;
+        gap: 1.5rem;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        div{
+            flex: 1 1 240px;
+        }
+        h3{
+            margin: 4% 0;
+            text-decoration: underline;
+            font-size: 1.2rem;
+        }
+        p{
+            font-size: 1rem;
+            margin: 2% 0;
+        }
+    }
+    form{
+        padding: 3% 5%;
+        background-color: #162b47;
+        fieldset{
+            border-style: none;
+            div.form-group{
+                label{
+                    text-align: left;
+                    margin-bottom: 2%;
+                }
+                input{
+                    padding: 1rem;
+                    border-radius: 10px;
+                    border-style: solid;
+                    border-color: transparent;
+                }
+                input:focus{
+                    transition: 1s ease;
+                    outline: none;
+                    border-color: var(--color-accent-variant2);
+                    border-style: solid;
+                    border-width: 3px;
+                }
+                input[type="checkbox"]:checked{
+                    accent-color: var(--color-accent-variant2);
+                }
+                margin: 0 10%;
+                display: flex;
+                flex-direction: column;
+            }
+            button.btn-form{
+                display: block;
+                margin-left: 10%;
+                color: var(--color-primary-dark);
+                font-weight: bold;
+                background-color: var(--color-accent-variant2);
+                border-style: none;
+                padding: 0.5rem;
+                border-radius: 5px;
+            }
+        }
+    }
+}
+
+section.rooms{
+    padding: 2%;
+    color: var(--color-text-primary);
+    background-color: var(--color-primary-light);
+    .missions{
+        background-color: var(--color-primary-dark);
+        width: 10.5%;
+        padding: 1%;
+        border-radius: 10px;
+        text-align: center;
+    }
+    div.salles-container{
+        margin: 2% 0;
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 2%;
+        div.salle:hover{
+            transition: 1s ease;
+            box-shadow: 12px 12px 12px ;
+            scale: 1.05;
+
+        }
+        div.salle{
+            border-radius: 10px;
+            color: var(--color-primary-dark);
+            /* border-color: var(--color-primary-dark); */
+            /* border-style: solid; */
+            background-color: var(--color-bg);
+            p, h3{
+                margin-left: 10%;
+            }
+            img{
+                border-radius: 6px;
+                border-bottom-left-radius: 0;
+                border-bottom-right-radius: 0;
+                width: 100%;
+                height: 200px;
+                object-fit: cover;
+            }
+            div.container-stars{
+                display: flex;
+                margin-left: 10%;
+                img{
+                    width: 5%;
+                    height: auto;
+                }
+                p{
+                    margin-left: 29.5%;
+                }
+            }
+            div.description{
+                margin-top: 2%;
+                margin-left: 5%;
+                margin-bottom: 1rem;
+                gap: 1rem;
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+            }
+            div.infos-salle{
+                display: flex;
+                gap: 1rem;
+                margin-left: 2%;
+                position: relative;
+                bottom: 6%;
+                p{
+                    margin: 0;
+                    color: var(--color-primary-dark);
+                    padding: 0.5rem 1rem;
+                    font-weight: bold;
+                    border-radius: 20px;
+                    border-style: solid;
+                    border-width: 1px;
+                    border-color: var(--color-text-primary);
+                    background-color: var(--color-accent-variant2);
+                }
+            }
+        }
+    }
+}
+
+footer{
+    padding: 2%;
+    align-items: center;
+    display: flex;
+    color: var(--color-text-primary);
+    background-color: var(--color-primary);
+    gap: 5%;
+    img{
+        width: 35%;
+    }
+    ul{
+        li{
+            list-style: none;
+        }
+        li:first-child{
+            margin-bottom: 20%;
+            font-size: 1.15rem;
+        }
+    }
+}
+a{
+    color: inherit;
+    text-decoration: none;
+}
+a:hover{
+    text-decoration: underline;
+}
+
+@media screen and (max-width: 700px) {
+    header{
+        img{
+            width: 50%;
+        }
+    }
+    nav{
+        ul{
+            li:not(:last-child){
+                display: none;
+            }
+        }
+    }
+    div.salles-container {
+        display: grid;
+        grid-template-columns: 1fr !important;
+        height: 150vh;
+    }
+    section.rooms h2{
+        margin: 5% 0;
+    }
+    section.rooms p.missions{
+        width: 40%;
+        padding: 1rem ;
+    }
+    footer{
+        img{
+            display: none;
+        }
+        flex-direction: row;
+        ul{
+            margin: 20%;
+            li{
+                margin-bottom: 2%;
+            }
+        }
+    }
+}

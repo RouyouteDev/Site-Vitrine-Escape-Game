@@ -1,0 +1,23 @@
+:root {
+    --color-primary: #1f3a5f;   
+    --color-primary-dark: #162b47;
+    --color-primary-light: #3b5b8a;
+
+    --color-accent: #ff6b57;
+    --color-accent-variant1: #e24f3b;
+    --color-accent-variant2: #ff8d7d;
+
+    --color-bg: #f6f8fb;
+    --color-bg-variant: #ffffff;
+
+    --color-text-primary: #ffffff;
+    --color-text: #9aa5b5;
+    --color-text2: #3d4a5f;
+}
+
+body{
+    background-color: var(--color-primary-dark);
+}
+main{
+    color: var(--color-bg);
+}
